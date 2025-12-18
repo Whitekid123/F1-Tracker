@@ -1,0 +1,5 @@
+{
+  "name": "F1 Pulse - Race Stats Tracker",
+  "description": "Real-time Formula 1 dashboard featuring live standings, race schedules converted to Nigeria time, and driver statistics using the Ergast F1 API.",
+  "requestFramePermissions": []
+}
